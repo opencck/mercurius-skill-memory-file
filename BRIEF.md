@@ -14,7 +14,7 @@
   `memory.file.over`, называют скилл), инструменты `read_file`, `write_file`, `checkpoint`, `memory_search`,
   `memory_propose`, `run_command`.
 
-## Устройство
+## Как устроено
 
 | Файл | Что в нём |
 |------|-----------|
